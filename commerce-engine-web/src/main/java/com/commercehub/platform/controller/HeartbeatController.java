@@ -14,3 +14,4 @@ public class HeartbeatController {
         return ResponseEntity.ok("Successful");
     }
 }
+
